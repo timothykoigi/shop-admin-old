@@ -6,8 +6,8 @@
  *
  * If no VITE_API_URL is provided, it uses /api/public.
  */
-export const API_BASE_URL = "http://localhost:3000";
-  import.meta.env?.VITE_API_URL || "/api/public";
+export const API_BASE_URL =
+  import.meta.env.VITE_API_URL || "http://localhost:3000";
 
 const PRODUCTS_URL = `${API_BASE_URL}/products`;
 
